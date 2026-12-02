@@ -1,0 +1,12 @@
+{
+  "moduleId": "animecube-v1",
+  "moduleFamilyId": "animecube_v1",
+  "name": "Anime Cube",
+  "contentType": "video",
+  "version": "1.0.0",
+  "minAppVersion": "8.0.0",
+  "entry": "main.js",
+  "baseUrl": "https://animecube.live",
+  "language": "English Sub",
+  "category": "Anime"
+}

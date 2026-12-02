@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "repositoryId": "donghua-modules",
+  "name": "Donghua Modules",
+  "enabled": true,
+  "publishedAtMs": 1796198178666,
+  "modules": [
+    {
+      "moduleId": "animekhor-v1",
+      "moduleFamilyId": "animekhor_v1",
+      "moduleIdentity": "DH-VID-001-ANIMEKHOR",
+      "moduleIdentityNumber": 1,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animekhor-v1-v1.0.0/AnimeKhor-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animekhor-v1-v1.0.0/AnimeKhor-1.0.0.zip",
+      "sha256": "d0647f89d3277c4886026c4d938839543d67a428da1e6335a743deb76933e867",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "animexin-v1",
+      "moduleFamilyId": "animexin_v1",
+      "moduleIdentity": "DH-VID-002-ANIMEXIN",
+      "moduleIdentityNumber": 2,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animexin-v1-v1.0.0/AnimeXin-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animexin-v1-v1.0.0/AnimeXin-1.0.0.zip",
+      "sha256": "fa86544abc69cac1d38dd4b05072b40bf37ab832019172b5aedfa167cb3cacdb",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "lmanime-v1",
+      "moduleFamilyId": "lmanime_v1",
+      "moduleIdentity": "DH-VID-003-LMANIME",
+      "moduleIdentityNumber": 3,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-lmanime-v1-v1.0.0/LMAnime-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-lmanime-v1-v1.0.0/LMAnime-1.0.0.zip",
+      "sha256": "69c51b94237d992d3f3584c29d6bd231404e4cd9aa58cb33511c2eb788201428",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "donghuastream-v1",
+      "moduleFamilyId": "donghuastream_v1",
+      "moduleIdentity": "DH-VID-004-DONGHUASTREAM",
+      "moduleIdentityNumber": 4,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuastream-v1-v1.0.0/DonghuaStream-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuastream-v1-v1.0.0/DonghuaStream-1.0.0.zip",
+      "sha256": "8c09ddfa9878968704f67d1e017eed2436c566de7a92440f6cc5c692030efea3",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "animecube-v1",
+      "moduleFamilyId": "animecube_v1",
+      "moduleIdentity": "DH-VID-005-ANIMECUBE",
+      "moduleIdentityNumber": 5,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animecube-v1-v1.0.0/AnimeCube-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animecube-v1-v1.0.0/AnimeCube-1.0.0.zip",
+      "sha256": "7a588ba53946f2ba4a388a4f7afc88881420940fc0fe98f18b86f44f1855f205",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "donghuanation-v1",
+      "moduleFamilyId": "donghuanation_v1",
+      "moduleIdentity": "DH-VID-006-DONGHUANATION",
+      "moduleIdentityNumber": 6,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuanation-v1-v1.0.0/DonghuaNation-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuanation-v1-v1.0.0/DonghuaNation-1.0.0.zip",
+      "sha256": "924785a3b6340966a4e83a00c1af743f736058b41344d6d3d1cb465070236472",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "animekill-v1",
+      "moduleFamilyId": "animekill_v1",
+      "moduleIdentity": "DH-VID-007-ANIMEKILL",
+      "moduleIdentityNumber": 7,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animekill-v1-v1.0.0/AnimeKill-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-animekill-v1-v1.0.0/AnimeKill-1.0.0.zip",
+      "sha256": "e01fc3bc74e442bb5934aa3b9404f7e381b1c3e83f21bfe804819fc852ec8d48",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "luciferdonghua-v1",
+      "moduleFamilyId": "luciferdonghua_v1",
+      "moduleIdentity": "DH-VID-008-LUCIFERDONGHUA",
+      "moduleIdentityNumber": 8,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-luciferdonghua-v1-v1.0.0/LuciferDonghua-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-luciferdonghua-v1-v1.0.0/LuciferDonghua-1.0.0.zip",
+      "sha256": "f78cafcd1c9d92af76ae8776d042731fcca6ef0792a2b50fa306b63a0aadefff",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "anime4i-v1",
+      "moduleFamilyId": "anime4i_v1",
+      "moduleIdentity": "DH-VID-009-ANIME4I",
+      "moduleIdentityNumber": 9,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-anime4i-v1-v1.0.0/Anime4i-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-anime4i-v1-v1.0.0/Anime4i-1.0.0.zip",
+      "sha256": "bdff2673536218b2951bb4487d46f638e0610a4f1d460c71b988c3ad95978cf4",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "naruldonghua-v1",
+      "moduleFamilyId": "naruldonghua_v1",
+      "moduleIdentity": "DH-VID-010-NARULDONGHUA",
+      "moduleIdentityNumber": 10,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-naruldonghua-v1-v1.0.0/NarulDonghua-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-naruldonghua-v1-v1.0.0/NarulDonghua-1.0.0.zip",
+      "sha256": "6a4f43e0e0192e041a236ceaf04b290b8fe287092bbc21bf71d0823aba116c8c",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "chikianimation-v1",
+      "moduleFamilyId": "chikianimation_v1",
+      "moduleIdentity": "DH-VID-011-CHIKIANIMATION",
+      "moduleIdentityNumber": 11,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-chikianimation-v1-v1.0.0/ChikiAnimation-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-chikianimation-v1-v1.0.0/ChikiAnimation-1.0.0.zip",
+      "sha256": "6c7fbeeca908d55d87565aa58925e70e87cd5c26b0a5380c2fe9fea376e01a21",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    },
+    {
+      "moduleId": "donghuaworld-v1",
+      "moduleFamilyId": "donghuaworld_v1",
+      "moduleIdentity": "DH-VID-012-DONGHUAWORLD",
+      "moduleIdentityNumber": 12,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "8.0.0",
+      "packageUrl": "https://github.com/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuaworld-v1-v1.0.0/DonghuaWorld-1.0.0.zip",
+      "packagePath": "/YOUR_GITHUB_USERNAME/donghua-modules/releases/download/module-donghuaworld-v1-v1.0.0/DonghuaWorld-1.0.0.zip",
+      "sha256": "3285e9ccdee4551f080379adb67a82e0be778f047caa651e4a42a1cf3c4c162d",
+      "publishedAtMs": 1796198178666,
+      "changelog": [
+        "1.0.0: Initial untested release"
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Donghua",
+        "language": "English Sub"
+      }
+    }
+  ],
+  "defaultModules": {
+    "video": "animekhor-v1"
+  }
+}
